@@ -1,0 +1,23 @@
+let número:number =10;
+
+function teste(): void {
+let número2:number = 5; //local
+let resultado: number = número + número2;
+console.log(`Resultado: ${resultado}`);
+} 
+
+function outroTeste(): number {
+    let número3: number =20;
+    let resultado: number = número + número3;
+    return resultado;
+    } 
+
+    let ResOutroTeste: number = OutroTeste();
+
+    function teste3(x): void {
+console.log(`Argumento: ${x}`);
+
+        } 
+teste();
+OutroTeste();
+teste3(ResOutroTeste);
